@@ -1,0 +1,18 @@
+# Welcome to the Android team wiki page!
+
+## Android Studio Plugins
+* Android WiFi ADB: easily install and run app over wifi
+
+## Resources
+* [Android presentation](https://github.com/michiganhackers/L2H-Android-Presentation)
+  * Android basics and todo-list demo app. Refer to presentation notes for more detailed information.
+* [developer.android.com/guide](https://developer.android.com/guide/)
+  * Codelabs
+  * Free online courses
+  * Documentation
+* Youtube
+  * [The New Boston](https://www.youtube.com/user/thenewboston), [Slide Nerd](https://www.youtube.com/user/slidenerd), [Android Developer](https://www.youtube.com/channel/UCVHFbqXqoYvEWM1Ddxl0QDg), [Derek Banas](https://www.youtube.com/user/derekbanas)
+* Other
+  * [Android Hive](https://www.androidhive.info/), [Tutorials Point](https://www.tutorialspoint.com/android/index.htm), [Vogella](http://www.vogella.com/tutorials/android.html)
+* [github.com/JStumpp/awesome-android](https://github.com/JStumpp/awesome-android)
+  * Huge curated list of Android libraries and resources
