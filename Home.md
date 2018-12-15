@@ -1,6 +1,7 @@
 # Welcome to the Android team wiki page!
 
 ## Android Studio Plugins
+To add plugins, go to File > Settings > Plugins > Browse Repositories.
 * Android WiFi ADB: easily install and run app over wifi
 
 ## Resources
